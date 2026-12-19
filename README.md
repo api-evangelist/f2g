@@ -1,4 +1,4 @@
-# F2g
+# F2G Ltd
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-F2g Ltd is a biotechnology company focused on developing novel therapeutics for rare and life‑threatening fungal infections. Based in Manchester, United Kingdom, F2g leverages cutting‑edge science to create investigational therapies, aiming to expand treatment options for patients with limited alternatives. The organization emphasizes patient‑first ethos, scientific innovation, and collaboration with partners to address unmet medical needs in the antifungal space.
+F2g is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
 
-**Areas:** Company · Biotechnology · Therapeutics · FungalInfections · UK
+**Areas:** Antifungal · Therapeutics
 
-## F2g on APIs.io
+## F2G Ltd on APIs.io
 
-Everything profiled for F2g is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/f2g/](https://apis.io/providers/f2g/)** — or go straight to one of the APIs or properties below.
+Everything profiled for F2G Ltd is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/f2g/](https://apis.io/providers/f2g/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -80,7 +80,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [F2g Domain Security](https://apis.io/security/f2g/f2g-domain-security/)
+- [F2G Ltd Domain Security](https://apis.io/security/f2g/f2g-domain-security/)
 
 ## Where to find this API
 
@@ -91,25 +91,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 5.9** — minimal · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 1.1** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 58.9 |
+| Discoverability | 33.9 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
-| Access clarity | 8.5 |
+| Access clarity | 0.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -133,7 +133,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 3.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/f2g/](https://apis.io/providers/f2g/).
 
@@ -141,7 +141,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for F2g: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for F2G Ltd: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
